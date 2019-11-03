@@ -1,1 +1,1 @@
-- [Darknode Registry](https://github.com/renproject/darknode-sol/wiki/Darknode+Registry)
+- [Darknode Registry](https://github.com/renproject/darknode-sol/wiki/Darknode_Registry)

@@ -1,0 +1,1 @@
+Welcome to the Darknode Solifity wiki! This wiki documents the smart contract used to register Darknodes, distribute fees to Darknodes, and slash the bonds of Darknodes. It also documents that Shifter contracts that are used by RenVM to shift digit assets from one blockchain to another.

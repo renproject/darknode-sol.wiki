@@ -1,0 +1,1 @@
+This section discusses the Darknode Registry.

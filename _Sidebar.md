@@ -1,1 +1,4 @@
-- [Darknode Registry](https://github.com/renproject/darknode-sol/wiki/Darknode_Registry)
+- [Darknode Registry](https://github.com/renproject/darknode-sol/wiki/Darknode-Registry)
+- [Darknode Payments](https://github.com/renproject/darknode-sol/wiki/Darknode-Payments)
+- [Darknode Slasher](https://github.com/renproject/darknode-sol/wiki/Darknode-Slasher)
+- [Shifter](https://github.com/renproject/darknode-sol/wiki/Shifter)
